@@ -1,11 +1,8 @@
-Welcome to the Epic-Knights wiki!
+For those who want to make an addon:
 
-to add the mod as a dependency
+To add the mod as a dependency you should add the following lines to repositories and dependencies section in build.gradle file:
 
-in build.gradle add the following lines to repositories and dependencies section:
-
-
-`
+```
 repositories {
     maven {
         name = "EpicKnights"
@@ -20,5 +17,4 @@ repositories {
 dependencies {
     implementation "io.github.magistu:1.18.2-epic-knights-forge:8.2"
 }
-`
-
+```
