@@ -2,7 +2,7 @@ For those who want to make an addon:
 
 To add the mod as a dependency you should add the following lines to repositories and dependencies section in build.gradle file:
 
-
+```
 repositories {
     maven {
         name = "EpicKnights"
@@ -17,4 +17,4 @@ repositories {
 dependencies {
     implementation "io.github.magistu:1.18.2-epic-knights-forge:8.2"
 }
-
+```
