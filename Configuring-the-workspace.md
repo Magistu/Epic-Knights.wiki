@@ -1,4 +1,4 @@
-To add the mod as a dependency, you must insert the following lines into the repositories and dependencies section in your build.gradle file:
+To add the mod as a dependency, you must insert the following lines into the repositories and dependencies section of the build.gradle file:
 
 Forge:
 ```
