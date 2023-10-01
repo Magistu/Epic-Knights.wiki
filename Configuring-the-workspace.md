@@ -1,6 +1,6 @@
 For those who want to make an addon:
 
-To add the mod as a dependency you should add the following lines to repositories and dependencies section in build.gradle file:
+To add the mod as a dependency, you should add the following lines to repositories and dependencies section in the build.gradle file:
 
 Forge:
 ```
