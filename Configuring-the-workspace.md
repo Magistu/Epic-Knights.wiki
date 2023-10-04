@@ -7,10 +7,6 @@ repositories {
         name = "EpicKnights"
         url = "https://s01.oss.sonatype.org/content/groups/public/"
     }
-    maven {
-        name = "ClothConfig"
-        url 'https://maven.shedaniel.me/' 
-    }
 }
 
 dependencies {
@@ -24,10 +20,6 @@ repositories {
     maven {
         name = "EpicKnights"
         url = "https://s01.oss.sonatype.org/content/groups/public/"
-    }
-    maven {
-        name = "ClothConfig"
-        url 'https://maven.shedaniel.me/' 
     }
 }
 
