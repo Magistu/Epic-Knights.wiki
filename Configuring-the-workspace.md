@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    implementation "io.github.magistu:1.18.2-epic-knights-forge:8.2"
+    modApi "io.github.magistu:1.18.2-epic-knights-forge:8.2"
 }
 ```
 
