@@ -1,5 +1,5 @@
 To set up a project dependent on the Epic Knights mod, follow these two steps:
-1. Create a new Architectury project. Highly recommended doing it via [plugin](https://plugins.jetbrains.com/plugin/16210-architectury) for Intellij.
+1. Create a new Architectury project. It is highly recommended doing it via [plugin](https://plugins.jetbrains.com/plugin/16210-architectury) for Intellij.
 2. Insert the following lines into the repositories and dependencies section of the build.gradle files located in forge and fabric folders:
 
 Forge:
