@@ -5,10 +5,7 @@ To set up a project dependent on the Epic Knights mod, follow these two steps:
 Forge:
 ```
 repositories {
-    maven {
-        name = "EpicKnights"
-        url = "https://s01.oss.sonatype.org/content/groups/public/"
-    }
+    maven { url = "https://s01.oss.sonatype.org/content/groups/public/" }
 }
 
 dependencies {
@@ -19,10 +16,8 @@ dependencies {
 Fabric:
 ```
 repositories {
-    maven {
-        name = "EpicKnights"
-        url = "https://s01.oss.sonatype.org/content/groups/public/"
-    }
+    maven { url "https://s01.oss.sonatype.org/content/groups/public/" }
+    maven { url "https://maven.terraformersmc.com/releases/" }
 }
 
 dependencies {
